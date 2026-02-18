@@ -1,58 +1,42 @@
-# ELVIS Trading Bot - Project Overview
+# ELVIS — Algorithmic Trading Bot
 
-![Project Image](../images/elvis.png)
+> ⚠️ **NOT FOR LIVE TRADING** — ELVIS is an experimental research system. All strategies run in **paper trading mode only**. Never deploy with real funds without fully understanding the risks. Algorithmic trading can result in total loss of capital.
 
-## Introduction
+## Overview
 
-The ELVIS Trading Bot is a modular, machine learning-driven algorithmic trading system for automated cryptocurrency trading. The system integrates multiple ML architectures (Random Forest, Neural Network, Transformer, Ensemble) and supports real-time data processing, risk management, and trade execution.
+ELVIS is a modular, ML-driven algorithmic trading system for cryptocurrency markets. It integrates multiple machine learning architectures and supports real-time data processing, risk management, backtesting, and paper trading simulation.
 
-**Key Features:**
-- Modular design with a clear separation of models, strategies, executors, and data pipelines
-- Strategy pattern for flexible trading logic
-- Comprehensive monitoring and visualization (Console Dashboard, Telegram Bot, Grafana)
-- Backtesting and evaluation framework
-- Secure configuration, secrets management, and extensive logging
-
-## System Architecture
-
-The system is organized into the following core modules:
-- Models: ML models for prediction (RandomForest, Neural Network, Transformer, Ensemble)
-- Trading System: Strategies and execution backends
-- Data Pipeline: Downloading, cleaning, and feature engineering on market data
-- Training Pipeline: Distributed training for ML and RL models
-- Utilities & Monitoring: Console dashboard, Telegram alerts, Prometheus/Grafana observability
-
-See detailed mermaid diagrams and architecture docs in the `/docs` folder of the repository.
-
-## Project Structure (Excerpt)
-```
-BTC_BOT/
-├── main.py
-├── core/
-│   ├── models/
-│   ├── data/
-│   ├── metrics/
-├── trading/
-│   ├── strategies/
-│   ├── execution/
-│   ├── data/
-│   └── risk/
-├── training/
-│   ├── models/
-│   └── training_results/
-├── utils/
-├── scripts/
-├── models/
-├── docs/
-├── tests/
-├── images/
-```
-
-Refer to the latest [project_cleanup_summary.md](https://github.com/cluster2600/ELVIS/blob/main/project_cleanup_summary.md) for a complete structure and organization.
+**Repository:** [cluster2600/ELVIS](https://github.com/cluster2600/ELVIS)
 
 ---
 
-## See Also
-- [Installation](./Installation)
-- [Usage](./Usage)
-- [FAQ](./FAQ)
+## Sprint Status
+
+| Sprint | Focus | Status |
+|--------|-------|--------|
+| Sprint 1 | Core ML models, paper trading harness, security hardening | ✅ Done |
+| Sprint 2 | Reinforcement learning (PPO/DQN), live data feeds | 🔄 In Progress |
+| Sprint 3 | Multi-exchange support, portfolio-level risk | 📋 Planned |
+| Sprint 4 | Strategy optimization, walk-forward validation | 📋 Planned |
+| Sprint 5 | Production-grade monitoring, kill-switch hardening | 📋 Planned |
+
+---
+
+## Key Metrics (Paper Trading — Sprint 1)
+
+| Metric | Value |
+|--------|-------|
+| Sharpe Ratio | 0.69 |
+| Max Drawdown | 0.009% |
+| Win Rate | 70% |
+| Mode | Paper trading only |
+
+---
+
+## Quick Links
+
+- [Setup](./Setup) — Installation and configuration
+- [Architecture](./Architecture) — System design and component diagram
+- [Paper Trading](./Paper-Trading) — Results and how to run
+- [Security](./Security) — Vault, secrets, and kill-switch
+- [Roadmap](./Roadmap) — Sprint 1–5 plan
